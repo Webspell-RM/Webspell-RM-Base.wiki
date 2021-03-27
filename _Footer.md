@@ -1,0 +1,1 @@
+Dokumentation für Webspell-RM | Content-Management-System | Copyright © 2018-2021 by [Webspell-RM](https://www.webspell-rm.de)
