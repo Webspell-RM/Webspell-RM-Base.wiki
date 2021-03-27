@@ -1,4 +1,5 @@
-**Willkommen bei der Webspell-RM - Dokumentation**
+# Willkommen bei der Webspell-RM - Dokumentation
+![RM](https://www.webspell-rm.de/includes/themes/webspell-rm/images/logo.png)
 
 Das beliebte Webspell CMS wurde komplett überarbeitet und bietet unzählige neue Features.
 
