@@ -5,3 +5,12 @@ Die folgende Installationsanleitung für Webspell_RM zeigt Euch, wie Webspell-RM
 
 **Lizenzvereinbarung akzeptieren**
 ![Install-2](https://www.webspell-rm.de/includes/plugins/pic_update/images/183.png)
+
+URL zur Seite eingetragen / CHMOD erfüllt (alle grün).<br>
+Installation / update angeklickt und weiter.
+![Install-3](https://www.webspell-rm.de/includes/plugins/pic_update/images/184.png)
+
+**Unter _Daten Konfiguration_ trag Ihr die Daten ein, die Ihr von Ihrem Hoster erhalten habt.**<br>
+**Unter _webSPELL Konfiguration_ werden Eure Daten eingetragen, mit der Ihr Euch später auf Eurer Seite anmeldet.**
+
+![Install-4](https://www.webspell-rm.de/includes/plugins/pic_update/images/185.png)
