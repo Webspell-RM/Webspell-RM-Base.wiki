@@ -35,3 +35,9 @@ Installation beginnt
 **Schritt 6:**<br>
 Installation ist abgeschlossen und ihr könnt eure Seite betrachten
 ![Install-6](https://www.webspell-rm.de/includes/plugins/pic_update/images/187.png)
+
+***
+
+**Schritt 7:**<br>
+Eure Webseite
+![Webseite](https://www.webspell-rm.de/includes/plugins/pic_update/images/173.jpg)
