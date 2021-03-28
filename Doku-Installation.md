@@ -40,4 +40,4 @@ Installation ist abgeschlossen und ihr könnt eure Seite betrachten
 
 **Schritt 7:**<br>
 Eure Webseite
-![Webseite](https://www.webspell-rm.de/includes/plugins/pic_update/images/173.jpg)
+![Demo](https://www.webspell-rm.de/includes/plugins/pic_update/images/179.png)
