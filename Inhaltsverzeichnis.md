@@ -4,6 +4,13 @@
 * [Installationsanleitung](https://github.com/Webspell-RM/Webspell-RM/wiki/Doku-Installation)
 * Updates, Plugins und Layouts<br>
   * [Wie halte ich Webspell-RM auf den aktuellen Stand?](https://github.com/Webspell-RM/Webspell-RM/wiki/Doku-Webspell-RM-aktuellen-Stand-updaten)
+  * Wie halte ich ein Plugin auf den aktuellen Stand?
+  * Wie installiere ich ein Plugin
+  * Wie aktiviere ich ein Widget
+  * Wie kann ich ein Widget auf einer bestimmten Seite darstellen
+  * Wie installiere ich ein neues Template
+  * Wie aktiviere ich ein neues Template
+  * Wie verändere ich das Layout eines Template
 
 
 
