@@ -23,3 +23,15 @@ Installation / update angeklickt und weiter.
 Unter _Daten Konfiguration_ trag Ihr die Daten ein, die Ihr von Ihrem Hoster erhalten habt.<br>
 Unter _webSPELL Konfiguration_ werden Eure Daten eingetragen, mit der Ihr Euch später auf Eurer Seite anmeldet.
 ![Install-4](https://www.webspell-rm.de/includes/plugins/pic_update/images/185.png)
+
+***
+
+**Schritt 5:**<br>
+Installation beginnt
+![Install-5](https://www.webspell-rm.de/includes/plugins/pic_update/images/186.png)
+
+***
+
+**Schritt 6:**<br>
+Installation ist abgeschlossen und ihr könnt eure Seite betrachten
+![Install-6](https://www.webspell-rm.de/includes/plugins/pic_update/images/187.png)
