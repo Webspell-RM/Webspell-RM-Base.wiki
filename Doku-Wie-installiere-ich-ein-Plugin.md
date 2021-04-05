@@ -1,4 +1,5 @@
-Die folgende Installationsanleitung für Webspell_RM zeigt Euch, wie Plugins innerhalb weniger Minuten auf Eurem Webspace korrekt und ohne Fehler installiert wird. Wir zeigen Euch Schritt für Schritt die Installation bis zur Inbetriebnahme Eurer Webseite.
+Die folgende Installationsanleitung zeigt Euch wie man ein Plugin für Webspell-RM installiert.
+Wir zeigen Euch Schritt für Schritt die Installation bis zum Aufruf auf Eurer Webseite.
 
 **Schritt 1:**<br>
 Im Dashboard Plugin Verwaltung klicken. Im Untermenü auf Plugin Installer. Jetzt könnt Ihr Euch ein Plugin aussuchen und auf Installation klicken.
